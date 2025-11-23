@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: blog-api-server
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        value: mongodb+srv://annarshankarp_db_user:T9fdgGJYkF4C3hpc@cluster0.lbvxp4z.mongodb.net/blogsite_blogs?retryWrites=true&w=majority
+      - key: NODE_ENV
+        value: production
+
